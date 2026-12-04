@@ -1,0 +1,52 @@
+[
+  {
+    "id": "0eb3416a-3dff-436e-aaf2-0e1e231b877f",
+    "veiculoId": 1,
+    "cliente": "José Godoi",
+    "inicio": "2026-11-04T23:07:50.749Z",
+    "fim": null,
+    "duracaoMinutos": "12345",
+    "valorTotal": null,
+    "ativo": false
+  },
+  {
+    "id": "cc1bcbd7-dc36-4807-b043-79c5052bad6a",
+    "veiculoId": 2,
+    "cliente": "Mario",
+    "inicio": "2026-11-04T23:18:37.485Z",
+    "fim": null,
+    "duracaoMinutos": "122432354",
+    "valorTotal": null,
+    "ativo": false
+  },
+  {
+    "id": "19e17a9e-ae9d-4b99-a873-80889d01597a",
+    "veiculoId": 1,
+    "cliente": "hoseg",
+    "inicio": "2026-11-06T23:09:26.402Z",
+    "fim": null,
+    "duracaoMinutos": "123",
+    "valorTotal": null,
+    "ativo": false
+  },
+  {
+    "id": "a8b89409-60ec-4f5f-8c4d-3a0786529130",
+    "veiculoId": 1,
+    "cliente": "asfdsf",
+    "inicio": "2026-11-06T23:10:06.921Z",
+    "fim": null,
+    "duracaoMinutos": "128947387",
+    "valorTotal": null,
+    "ativo": false
+  },
+  {
+    "id": "a6bf4e41-442c-4c0b-aa2b-de7a069b3566",
+    "veiculoId": 1,
+    "cliente": "Ana",
+    "inicio": "2026-11-06T23:39:13.217Z",
+    "fim": null,
+    "duracaoMinutos": null,
+    "valorTotal": null,
+    "ativo": true
+  }
+]

@@ -1,13 +1,14 @@
 class Veiculo {
-    constructor(id, tipo, valorPorMinuto) {
+    constructor(id, tipo, valorPorMinuto, modelo, disponivel = true) {
         if (!Number(valorPorMinuto) || valorPorMinuto <= 0) throw new Error("Valor por minuto deve ser maior que zero");
-        if(!/patinete|bicicleta/.test(tipo)) throw new Error("Tipo de veículo inválido");
+        if (!/patinete|bicicleta/.test(tipo)) throw new Error("Tipo de veículo inválido");
 
-        this.id = id
-        this.tipo = tipo
-        this.valorPorMinuto = valorPorMinuto
+        this.id = id;
+        this.tipo = tipo.toLowerCase();
+        this.modelo = modelo.trim();
+        this.valorPorMinuto = parseFloat(valorPorMinuto);
+        this.disponivel = disponivel;
     }
-    disponivel = true;
 
     alugar() {
         if (!this.disponivel) throw new Error("Veículo não está disponível");
@@ -19,4 +20,4 @@ class Veiculo {
     }
 }
 
-module.exports = Veiculo;
+export default Veiculo;

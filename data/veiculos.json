@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "tipo": "bicicleta",
+    "modelo": "Bike Urbana",
+    "valorPorMinuto": 0.25,
+    "disponivel": false
+  },
+  {
+    "id": 2,
+    "tipo": "patinete",
+    "modelo": "City Pro",
+    "valorPorMinuto": 0.35,
+    "disponivel": true
+  }
+]
